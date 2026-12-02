@@ -66,6 +66,7 @@
         "signcert",
         "signcsr",
         "softprops",
+        "toplevel",
         "trimpath",
         "ucli",
         "urfave",
